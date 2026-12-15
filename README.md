@@ -49,4 +49,3 @@ mka bacon
 | `packages/apps/Launcher3` | [`android_packages_apps_Launcher3`](https://github.com/ortom-io/android_packages_apps_Launcher3) | `lineage-23.2-fixes` | Apache-2.0 |
 | `system/netd` | [`android_system_netd`](https://github.com/ortom-io/android_system_netd) | `lineage-23.2-ossi` | Apache-2.0 |
 | `vendor/lineage` | [`android_vendor_lineage`](https://github.com/ortom-io/android_vendor_lineage) | `lineage-23.2` | Apache-2.0 |
-| `vendor/qcom/opensource/power` | [`android_vendor_qcom_opensource_power`](https://github.com/ortom-io/android_vendor_qcom_opensource_power) | `lineage-23.2` | Apache-2.0 / BSD |

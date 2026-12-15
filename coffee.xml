@@ -34,7 +34,4 @@
 
   <remove-project name="LineageOS/android_vendor_lineage" />
   <project path="vendor/lineage" name="ortom-io/android_vendor_lineage" remote="github" revision="lineage-23.2" />
-
-  <remove-project name="LineageOS/android_vendor_qcom_opensource_power" />
-  <project path="vendor/qcom/opensource/power" name="ortom-io/android_vendor_qcom_opensource_power" remote="github" revision="lineage-23.2" groups="qcom,pakala-vendor" />
 </manifest>
