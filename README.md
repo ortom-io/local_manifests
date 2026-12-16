@@ -13,7 +13,7 @@ repo sync -c --no-clone-bundle --no-tags -j$(nproc --all)
 
 ### Proprietary Blobs
 
-Proprietary vendor blobs (`vendor/realme/coffee`) are **not** redistributed here. Extract them locally from a stock ColorOS / realme UI firmware dump or directly from your device:
+Proprietary vendor blobs (`vendor/realme/coffee`) are synced automatically from GitLab via `coffee.xml` (requires `--git-lfs` in `repo init`). Alternatively, you can extract them locally from a stock ColorOS / realme UI firmware dump:
 
 ```bash
 cd device/realme/coffee
@@ -37,6 +37,7 @@ mka bacon
 | Path | Repository | Branch | License |
 | --- | --- | --- | --- |
 | `device/realme/coffee` | [`android_device_realme_coffee`](https://github.com/ortom-io/android_device_realme_coffee) | `lineage-23.2` | Apache-2.0 |
+| `vendor/realme/coffee` | [`proprietary_vendor_realme_coffee`](https://gitlab.com/Cr1stal157/proprietary_vendor_realme_coffee) | `lineage-23.2` | Proprietary |
 | `kernel/realme/sm7435` | [`android_kernel_realme_sm7435`](https://github.com/ortom-io/android_kernel_realme_sm7435) | `lineage-23.2` | GPL-2.0 |
 | `kernel/realme/sm7435-modules` | [`android_kernel_realme_sm7435-modules`](https://github.com/ortom-io/android_kernel_realme_sm7435-modules) | `lineage-23.2` | GPL-2.0 / BSD / Dual |
 | `hardware/oplus` | [`android_hardware_oplus`](https://github.com/ortom-io/android_hardware_oplus) | `lineage-23.2` | Apache-2.0 |

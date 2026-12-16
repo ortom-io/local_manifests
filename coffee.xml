@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <!-- Device tree, inline OSS kernel, out-of-tree kernel modules, and Oplus hardware -->
+  <remote name="gitlab" fetch="https://gitlab.com/" />
+
+  <!-- Device tree, vendor blobs, inline OSS kernel, out-of-tree kernel modules, and Oplus hardware -->
   <project path="device/realme/coffee" name="ortom-io/android_device_realme_coffee" remote="github" revision="lineage-23.2" />
+  <project path="vendor/realme/coffee" name="Cr1stal157/proprietary_vendor_realme_coffee" remote="gitlab" revision="lineage-23.2" clone-depth="1" />
   <project path="kernel/realme/sm7435" name="ortom-io/android_kernel_realme_sm7435" remote="github" revision="lineage-23.2" />
   <project path="kernel/realme/sm7435-modules" name="ortom-io/android_kernel_realme_sm7435-modules" remote="github" revision="lineage-23.2" />
   <project path="hardware/oplus" name="ortom-io/android_hardware_oplus" remote="github" revision="lineage-23.2" />
