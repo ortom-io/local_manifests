@@ -3,38 +3,29 @@
   <remote name="gitlab" fetch="https://gitlab.com/" />
 
   <!-- Device tree, vendor blobs, inline OSS kernel, out-of-tree kernel modules, and Oplus hardware -->
-  <project path="device/realme/coffee" name="ortom-io/android_device_realme_coffee" remote="github" revision="lineage-23.2" />
-  <project path="vendor/realme/coffee" name="Cr1stal157/proprietary_vendor_realme_coffee" remote="gitlab" revision="lineage-23.2" clone-depth="1" />
-  <project path="kernel/realme/sm7435" name="ortom-io/android_kernel_realme_sm7435" remote="github" revision="lineage-23.2" />
-  <project path="kernel/realme/sm7435-modules" name="ortom-io/android_kernel_realme_sm7435-modules" remote="github" revision="lineage-23.2" />
-  <project path="hardware/oplus" name="ortom-io/android_hardware_oplus" remote="github" revision="lineage-23.2" />
+  <project path="device/realme/coffee" name="ortom-io/android_device_realme_coffee" remote="github" revision="lineage-24.0" />
+  <project path="vendor/realme/coffee" name="Cr1stal157/proprietary_vendor_realme_coffee" remote="gitlab" revision="lineage-24.0" clone-depth="1" />
+  <project path="kernel/realme/sm7435" name="ortom-io/android_kernel_realme_sm7435" remote="github" revision="lineage-24.0" />
+  <project path="kernel/realme/sm7435-modules" name="ortom-io/android_kernel_realme_sm7435-modules" remote="github" revision="lineage-24.0" />
+  <project path="hardware/oplus" name="ortom-io/android_hardware_oplus" remote="github" revision="lineage-24.0" />
 
   <!-- Custom CAF HAL forks (sm8450) -->
   <remove-project path="hardware/qcom-caf/sm8450/audio/graphservices" />
-  <project path="hardware/qcom-caf/sm8450/audio/graphservices" name="ortom-io/android_vendor_qcom_opensource_audioreach-graphservices" remote="github" revision="lineage-23.2-ossi" groups="qcom" />
+  <project path="hardware/qcom-caf/sm8450/audio/graphservices" name="ortom-io/android_vendor_qcom_opensource_audioreach-graphservices" remote="github" revision="lineage-24.0-ossi" groups="qcom" />
 
   <remove-project path="hardware/qcom-caf/sm8450/audio/primary-hal" />
-  <project path="hardware/qcom-caf/sm8450/audio/primary-hal" name="ortom-io/android_hardware_qcom_audio-ar" remote="github" revision="lineage-23.2-ossi" groups="qcom,waipio-vendor" />
+  <project path="hardware/qcom-caf/sm8450/audio/primary-hal" name="ortom-io/android_hardware_qcom_audio-ar" remote="github" revision="lineage-24.0-ossi" groups="qcom,waipio-vendor" />
 
   <remove-project path="hardware/qcom-caf/sm8450/display" />
-  <project path="hardware/qcom-caf/sm8450/display" name="ortom-io/android_hardware_qcom_display" remote="github" revision="coffee-ofp" groups="qcom" />
+  <project path="hardware/qcom-caf/sm8450/display" name="ortom-io/android_hardware_qcom_display" remote="github" revision="lineage-24.0-ofp" groups="qcom" />
 
-  <!-- Custom LineageOS / AOSP forks -->
-  <remove-project name="LineageOS/android_frameworks_av" />
-  <project path="frameworks/av" name="ortom-io/android_frameworks_av" remote="github" revision="lineage-23.2-fixes" groups="pdk,sysui-studio" />
-
+  <!-- Custom LineageOS / AOSP forks (minimal bring-up set) -->
   <remove-project name="LineageOS/android_frameworks_base" />
-  <project path="frameworks/base" name="ortom-io/android_frameworks_base" remote="github" revision="lineage-23.2-fixes" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
-
-  <remove-project name="LineageOS/android_frameworks_libs_systemui" />
-  <project path="frameworks/libs/systemui" name="ortom-io/android_frameworks_libs_systemui" remote="github" revision="lineage-23.2-fixes" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
-
-  <remove-project name="LineageOS/android_packages_apps_Launcher3" />
-  <project path="packages/apps/Launcher3" name="ortom-io/android_packages_apps_Launcher3" remote="github" revision="lineage-23.2-fixes" groups="pdk-fs,sysui-studio,pdk-cw-tvc" />
+  <project path="frameworks/base" name="ortom-io/android_frameworks_base" remote="github" revision="lineage-24.0-fixes" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
 
   <remove-project name="LineageOS/android_system_netd" />
-  <project path="system/netd" name="ortom-io/android_system_netd" remote="github" revision="lineage-23.2-ossi" groups="pdk" />
+  <project path="system/netd" name="ortom-io/android_system_netd" remote="github" revision="lineage-24.0-ossi" groups="pdk" />
 
   <remove-project name="LineageOS/android_vendor_lineage" />
-  <project path="vendor/lineage" name="ortom-io/android_vendor_lineage" remote="github" revision="lineage-23.2" />
+  <project path="vendor/lineage" name="ortom-io/android_vendor_lineage" remote="github" revision="lineage-24.0" />
 </manifest>
