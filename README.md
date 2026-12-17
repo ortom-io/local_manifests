@@ -44,6 +44,8 @@ mka bacon
 | `hardware/qcom-caf/sm8450/audio/graphservices` | [`android_vendor_qcom_opensource_audioreach-graphservices`](https://github.com/ortom-io/android_vendor_qcom_opensource_audioreach-graphservices) | `lineage-24.0-ossi` | BSD-3-Clause |
 | `hardware/qcom-caf/sm8450/audio/primary-hal` | [`android_hardware_qcom_audio-ar`](https://github.com/ortom-io/android_hardware_qcom_audio-ar) | `lineage-24.0-ossi` | Apache-2.0 / BSD |
 | `hardware/qcom-caf/sm8450/display` | [`android_hardware_qcom_display`](https://github.com/ortom-io/android_hardware_qcom_display) | `lineage-24.0-ofp` | Apache-2.0 / BSD |
+| `frameworks/av` | [`android_frameworks_av`](https://github.com/ortom-io/android_frameworks_av) | `lineage-24.0-fixes` | Apache-2.0 |
 | `frameworks/base` | [`android_frameworks_base`](https://github.com/ortom-io/android_frameworks_base) | `lineage-24.0-fixes` | Apache-2.0 |
+| `packages/apps/Launcher3` | [`android_packages_apps_Launcher3`](https://github.com/ortom-io/android_packages_apps_Launcher3) | `lineage-24.0-fixes` | Apache-2.0 |
 | `system/netd` | [`android_system_netd`](https://github.com/ortom-io/android_system_netd) | `lineage-24.0-ossi` | Apache-2.0 |
 | `vendor/lineage` | [`android_vendor_lineage`](https://github.com/ortom-io/android_vendor_lineage) | `lineage-24.0` | Apache-2.0 |

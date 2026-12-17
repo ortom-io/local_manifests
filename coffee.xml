@@ -19,9 +19,15 @@
   <remove-project path="hardware/qcom-caf/sm8450/display" />
   <project path="hardware/qcom-caf/sm8450/display" name="ortom-io/android_hardware_qcom_display" remote="github" revision="lineage-24.0-ofp" groups="qcom" />
 
-  <!-- Custom LineageOS / AOSP forks (minimal bring-up set) -->
+  <!-- Custom LineageOS / AOSP forks -->
+  <remove-project name="LineageOS/android_frameworks_av" />
+  <project path="frameworks/av" name="ortom-io/android_frameworks_av" remote="github" revision="lineage-24.0-fixes" groups="pdk,sysui-studio" />
+
   <remove-project name="LineageOS/android_frameworks_base" />
   <project path="frameworks/base" name="ortom-io/android_frameworks_base" remote="github" revision="lineage-24.0-fixes" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
+
+  <remove-project name="LineageOS/android_packages_apps_Launcher3" />
+  <project path="packages/apps/Launcher3" name="ortom-io/android_packages_apps_Launcher3" remote="github" revision="lineage-24.0-fixes" groups="pdk-fs,sysui-studio,pdk-cw-tvc" />
 
   <remove-project name="LineageOS/android_system_netd" />
   <project path="system/netd" name="ortom-io/android_system_netd" remote="github" revision="lineage-24.0-ossi" groups="pdk" />
