@@ -1,6 +1,6 @@
 # LineageOS 24.0 Local Manifest for realme 12 Pro+ 5G (`coffee`)
 
-Canonical `local_manifests` repository to sync and build LineageOS 24.0 (Android 17) for **realme 12 Pro+ 5G** (`coffee` / `RMX3840`, SM7435 / `parrot`) from source.
+Canonical `local_manifests` repository to sync and build LineageOS 24.0 (Android 17) for **realme 12 Pro+ 5G** (`coffee`, SM7435 / `parrot`) from source.
 
 ## Usage
 
